@@ -1,0 +1,5 @@
+sudo apt-get update
+sudo apt-get install -y xfce4 xfce4-terminal tightvncserver novnc websockify python3-tk x11-apps
+
+vncserver :1 -geometry 1280x800 -depth 16
+websockify --web=/usr/share/novnc/ --wrap-mode=ignore 6080 localhost:5901
